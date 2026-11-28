@@ -6,8 +6,6 @@ Most of my personal work these days is in Go: TUIs, Neovim/tmux plugins, and a s
 
 You can explore it at [planetario.sh](https://planetario.sh).
 
-I'm currently open to work. Ideally a small startup building developer tools in Go.
-
 Remote from Argentina, UTC-3.
 
 #### Experience
